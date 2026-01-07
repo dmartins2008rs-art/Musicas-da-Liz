@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>App da Liz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>🎶 Cantar com a Liz</h2>
+
+  <ul class="lista-musicas">
+    <li><button onclick="tocarMusica(1)">🎵 Costura com Jesus</button></li>
+    <li><button onclick="tocarMusica(2)">🎵 Jesus no Barquinho</button></li>
+    <li><button onclick="tocarMusica(3)">🎵 Gaita pra Jesus</button></li>
+    <li><button onclick="tocarMusica(4)">🎵 Pedalando com Jesus</button></li>
+    <li><button onclick="tocarMusica(5)">🎵 Abelinha de Jesus</button></li>
+    <li><button onclick="tocarMusica(6)">🎵 Deus é tão Bom</button></li>
+    <li><button onclick="tocarMusica(7)">🎵 Deus cuida de mim</button></li>
+  </ul>
+
+  <audio id="player" controls></audio>
+
+  <br><br>
+  <button onclick="iniciarPlaylist()">▶️ Tocar todas</button>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: url("fundo.jpg") no-repeat center center;
+  background-size: cover;
+}
+;
+}
+player {
+  position: absolute;
+  left: 30px;        /* lado do texto */
+  bottom: 20px;      /* MAIS BAIXO */
+  transform: scale(0.75); /* DIMINUI */
+  transform-origin: left bottom;
+}
+.personagens {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.personagens img {
+  width: 120px;
+  border-radius: 20px;
+}
+
+button {
+  font-size: 18px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ffcc00;
+  cursor: pointer;
+}
+
+.lista-musicas {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-musicas li {
+  background: #fff;
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 15px;
+  width: 250px;
+  cursor: pointer;
+}
+
+/* CONTAINER DO PLAYER */
+#player {
+  position: absolute;
+  left: 40px;          /* canto esquerdo */
+  bottom: 25px;        /* bem embaixo */
+  transform: scale(0.7); /* DIMINUI o player */
+  transform-origin: left bottom;
+  z-index: 10;
+}
+
+/* GARANTE QUE QUALQUER PLAYER OBEDEÇA */
+#player video,
+#player ifr
+

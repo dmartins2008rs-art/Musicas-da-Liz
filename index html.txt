@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>App da Liz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="personagens">
+    <img src="liz.png" alt="Liz">
+    <img src="vovo_daniel.png" alt="Vovô Daniel">
+    <img src="vovo_sandra.png" alt="Vovó Sandra">
+  </div>
+
+  <button id="btn-cantar">🎵 Cantar com a Liz</button>
+</div>
+
+
+
+  <ul class="lista-musicas">
+    <li onclick="tocar('musica1.mp3')">🎵 Costura com Jesus</li>
+    <li onclick="tocar('musica2.mp3')">🎵 Jesus no barquinho</li>
+    <li onclick="tocar('musica3.mp3')">🎵 Toca toca vovo Daniel </li>
+    <li onclick="tocar('musica4.mp3')">🎵 Pedalando com Jesus </li>
+
+  </ul>
+
+  <audio id="player" controls></audio>
+
+  <br><br>
+  <button onclick="voltarInicio()">⬅️ Voltar</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
